@@ -1,0 +1,52 @@
+name: Bug Report
+description: Report a non-security software defect.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not report security vulnerabilities publicly.
+        Contact contact@0xcon.org for responsible disclosure.
+
+  - type: input
+    id: product
+    attributes:
+      label: Affected Product
+      placeholder: 0XCON, AEGIS, SENTINEL, GEN0X
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: This report contains no secrets or sensitive information.
+          required: true
