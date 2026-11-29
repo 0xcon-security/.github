@@ -1,0 +1,35 @@
+name: Feature Request
+description: Suggest an improvement to the 0XCON ecosystem.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: product
+    attributes:
+      label: Product or Component
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Opportunity
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+    validations:
+      required: true
+
+  - type: textarea
+    id: benefits
+    attributes:
+      label: Expected Benefits
+
+  - type: textarea
+    id: security
+    attributes:
+      label: Security and Privacy Considerations
