@@ -98,15 +98,19 @@ Our priority is dependable engineering, responsible security practices, and cust
 
 Please report potential security vulnerabilities privately to contact@0xcon.org.
 
-## Meet 0xycat
+## Meet OMBRA
 
 <div align="center">
 
-<img src="../assets/branding/oxcon-mascot.webp" width="180" alt="0xycat, the official 0XCON mascot">
+<img src="../assets/branding/oxcon-mascot.webp" width="180" alt="OMBRA, the official 0XCON mascot">
 
-**The official guardian of the 0XCON ecosystem.**
+**OMBRA — The Blockchain Assassin**
 
-Representing vigilance, intelligence, resilience, and digital protection.
+*Observation · Monitoring · Blockchain · Reconnaissance · Assurance*
+
+The official guardian of the 0XCON ecosystem, representing vigilance, intelligence, resilience, and digital protection.
+
+**From the shadows, truth emerges.**
 
 </div>
 
